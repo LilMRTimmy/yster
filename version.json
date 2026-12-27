@@ -1,10 +1,8 @@
 {
-  "v": 26,
-  "name": "1.26",
+  "v": 27,
+  "name": "1.27",
   "new": [
-    "New music player with song, artist and cover",
-    "Song names from Spotify after one switch, no codes",
-    "Play and pause react at once",
-    "A clearer Pause button in your workout"
+    "Fixed: Spotify no longer asks for a login that fails",
+    "Clear steps to show the song, artist and cover"
   ]
 }
