@@ -1,7 +1,10 @@
 {
-  "v": 25,
-  "name": "1.25",
+  "v": 26,
+  "name": "1.26",
   "new": [
-    "Clearer wording under Estimated daily burn"
+    "New music player with song, artist and cover",
+    "Song names from Spotify after one switch, no codes",
+    "Play and pause react at once",
+    "A clearer Pause button in your workout"
   ]
 }

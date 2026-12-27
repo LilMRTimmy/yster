@@ -9,7 +9,7 @@ A gym and food tracker for South Africa. For Android 8 and newer.
 - 463 exercises, ready-made plans, rest timer and weight suggestions
 - Weight, measurements, strength and progress photos
 
-Everything you log stays on your phone. There is no account. Once a day the app looks at one small file here to see if there is a new version. You can switch that off under Me.
+Everything you log stays on your phone. There is no account. Once a day the app looks at one small file here to see if there is a new version. You can switch that off under Me. When Spotify plays, it gets the cover of that song from Spotify, and sends only the number of the song.
 
 ## Install
 
