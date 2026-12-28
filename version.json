@@ -1,8 +1,9 @@
 {
-  "v": 27,
-  "name": "1.27",
+  "v": 28,
+  "name": "1.28",
   "new": [
-    "Fixed: Spotify no longer asks for a login that fails",
-    "Clear steps to show the song, artist and cover"
+    "Friends: see each other's streaks, workouts and lifts",
+    "Swap codes and accept each other. It is off until you turn it on, under Train",
+    "Your body weight, food and photos are never shared"
   ]
 }

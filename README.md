@@ -8,8 +8,11 @@ A gym and food tracker for South Africa. For Android 8 and newer.
 - Daily targets worked out from your weight, height, age and goal
 - 463 exercises, ready-made plans, rest timer and weight suggestions
 - Weight, measurements, strength and progress photos
+- Friends: see each other's streaks, workouts and lifts. Off until you turn it on
 
-Everything you log stays on your phone. There is no account. Once a day the app looks at one small file here to see if there is a new version. You can switch that off under Me. When Spotify plays, it gets the cover of that song from Spotify, and sends only the number of the song.
+Everything you log stays on your phone, unless you turn on Friends. There is no account to make. Once a day the app looks at one small file here to see if there is a new version. You can switch that off under Me. When Spotify plays, it gets the cover of that song from Spotify, and sends only the number of the song.
+
+If you turn on Friends, your name, weeks in a row, training days, workout names and lengths, kilos lifted, new bests and best lifts are kept on a small server, for the friends you accepted. Your body weight, food, photos, notes and the time of day you train are never sent. You can hide your training, or delete it all from the server, in the app. A profile that was not used for a year is removed. Your backup file holds the key to your profile, so keep it to yourself.
 
 ## Install
 
