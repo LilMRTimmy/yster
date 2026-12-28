@@ -16,7 +16,7 @@ If you turn on Friends, your name, weeks in a row, training days, workout names 
 
 ## Install
 
-1. On your phone, open **[Yster.apk](https://raw.githubusercontent.com/LilMRTimmy/yster/main/Yster.apk)**.
+1. On your phone, download **[Yster_V1.29.apk](https://raw.githubusercontent.com/LilMRTimmy/yster/main/Yster_V1.29.apk)**.
 2. Tap the downloaded file. If your phone asks, allow your browser to install apps.
 3. Already have Yster? Install over it. Do not uninstall first, or you lose what you logged.
 

@@ -1,9 +1,9 @@
 {
-  "v": 28,
-  "name": "1.28",
+  "v": 29,
+  "name": "1.29",
   "new": [
-    "Friends: see each other's streaks, workouts and lifts",
-    "Swap codes and accept each other. It is off until you turn it on, under Train",
-    "Your body weight, food and photos are never shared"
+    "Look for Yster’s new flexed arm icon on your home screen.",
+    "The new logo also appears inside your calorie ring and in notifications.",
+    "Future downloads will show the version number in the file name."
   ]
 }
